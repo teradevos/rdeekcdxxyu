@@ -1,11 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<IDOCTYPE html>
+  <html lang="uz">
+
+  <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sayt</title>
-</head>
-<body>
-    
-</body>
-</html>
+    <title>OCR va Formulani Tanib Olish</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>[ Rasmni Tanib Olish (ctrl + V)</h1>
+      <p class="info">Clipboard'dan rasm qo[yish uchun <strong>Ctrl + V</strong> tugmasini bosing</p>
+      <div class="image-preview" id="imagePreview"></div>
+      <div class="controls">
+        | <button id="convertBtn">Matnni Ajratish</button>
+      </div>
+      <div class="result-section">
+        <h2>[] Ajratilgan Matn:</h2>
+        <textarea id="resultText" rows="10" placeholder="Matn bu yerda ko[Jrinadi..."></textarea>
+        <div class="download-buttons">
+          <button id="downloadText">.txt yuklash</button>
+          <button id="downloadDocx">.docx yuklash</button>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+    <script src="script.js"></script>
